@@ -9,16 +9,16 @@ class Teploy < Formula
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/useteploy/teploy-cli/releases/download/v0.1.60/teploy_darwin_amd64.tar.gz"
-      sha256 "9386d839089578c79bd6eb7815d0a2c5a77a09046d8d0fbd6fa7211da7a8ac63"
+      url "https://github.com/useteploy/teploy-cli/releases/download/v0.1.61/teploy_darwin_amd64.tar.gz"
+      sha256 "a44b5866ce00ca27a76ceb8a380c8cc1cd3bc76dcfbef121e651f3a25ca262f5"
 
       define_method(:install) do
         bin.install "teploy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/useteploy/teploy-cli/releases/download/v0.1.60/teploy_darwin_arm64.tar.gz"
-      sha256 "244a960c7ebd12af6f55b53ebe81e9b6e6bd8faf4175a7666fc87ff522f40564"
+      url "https://github.com/useteploy/teploy-cli/releases/download/v0.1.61/teploy_darwin_arm64.tar.gz"
+      sha256 "c420cd680455e939228d95bbea5acd78d47a0edc8d1cb1eb41aa5e4544067904"
 
       define_method(:install) do
         bin.install "teploy"
@@ -28,16 +28,16 @@ class Teploy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/useteploy/teploy-cli/releases/download/v0.1.60/teploy_linux_amd64.tar.gz"
-      sha256 "13efc340eba8a233cce58ae9035329d0d149a10dac03df248e641c63cb7cee35"
+      url "https://github.com/useteploy/teploy-cli/releases/download/v0.1.61/teploy_linux_amd64.tar.gz"
+      sha256 "65950c4a5b56e6544b2d583e255d2e0735c34be51107a1540a82e50154d2efbe"
 
       define_method(:install) do
         bin.install "teploy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/useteploy/teploy-cli/releases/download/v0.1.60/teploy_linux_arm64.tar.gz"
-      sha256 "a9ad828f9665c007f012160762207611e29125ed449eb019d402afdee646b8d4"
+      url "https://github.com/useteploy/teploy-cli/releases/download/v0.1.61/teploy_linux_arm64.tar.gz"
+      sha256 "4dc9a78b6eb95b71b43f072c4c35b8440278d6b44e7681839f83d562a19032c7"
 
       define_method(:install) do
         bin.install "teploy"
