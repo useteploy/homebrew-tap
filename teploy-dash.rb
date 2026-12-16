@@ -5,21 +5,21 @@
 class TeployDash < Formula
   desc "Self-hosted dashboard with uptime monitoring for Teploy CLI deployments"
   homepage "https://github.com/useteploy/teploy-dash"
-  version "0.1.37"
+  version "0.1.38"
   license "AGPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/useteploy/teploy-dash/releases/download/v0.1.37/teploy-dash_0.1.37_darwin_x86_64.tar.gz"
-      sha256 "92b182a665e38eb8df23634ab1fb190de3bc1943d12b41127b8fa70cf046be86"
+      url "https://github.com/useteploy/teploy-dash/releases/download/v0.1.38/teploy-dash_0.1.38_darwin_x86_64.tar.gz"
+      sha256 "8e81acfbdf0ead88bfa92a11fceb736a938ad2afa780faeacf9f24d09d592320"
 
       define_method(:install) do
         bin.install "teploy-dash"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/useteploy/teploy-dash/releases/download/v0.1.37/teploy-dash_0.1.37_darwin_arm64.tar.gz"
-      sha256 "d0e9e5649c21aed549a7d2fff2cd6e22d853d8c1d40f3922d39be811898f7933"
+      url "https://github.com/useteploy/teploy-dash/releases/download/v0.1.38/teploy-dash_0.1.38_darwin_arm64.tar.gz"
+      sha256 "af51ce01440ff6d52ed1084e8f08b5564aa25242fe892760c7071ce883f72256"
 
       define_method(:install) do
         bin.install "teploy-dash"
@@ -29,15 +29,15 @@ class TeployDash < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/useteploy/teploy-dash/releases/download/v0.1.37/teploy-dash_0.1.37_linux_x86_64.tar.gz"
-      sha256 "d1bfb75f3214b2966cb5b92e6becce5a2b22f659a311227fe9962aba2a4ac895"
+      url "https://github.com/useteploy/teploy-dash/releases/download/v0.1.38/teploy-dash_0.1.38_linux_x86_64.tar.gz"
+      sha256 "3bab8fa44a36d2ca3dc710d5d20aa1d8e158899391812fed04784f5bfd1c179b"
       define_method(:install) do
         bin.install "teploy-dash"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/useteploy/teploy-dash/releases/download/v0.1.37/teploy-dash_0.1.37_linux_arm64.tar.gz"
-      sha256 "622aa12a4c52282600ba2c7bbea34ab449709cdeb608a6da45d80ed3b447bde6"
+      url "https://github.com/useteploy/teploy-dash/releases/download/v0.1.38/teploy-dash_0.1.38_linux_arm64.tar.gz"
+      sha256 "b38964b477ffbac32a1b42ede5f93c655ff81c561dfd47f0e4a9b3bdf1574d64"
       define_method(:install) do
         bin.install "teploy-dash"
       end
